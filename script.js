@@ -1,18 +1,4 @@
-/* =====================================================================
-   EDIT HERE  -  ito lang ang kailangan mong baguhin sa buong website.
 
-   PAANO MAGLAGAY NG MGA IMAGE:
-   1. Gumawa ng folder na "images" katabi ng index.html
-   2. Ilagay doon ang mga picture mo (jpg o png)
-   3. Isulat sa ibaba ang eksaktong pangalan ng file (kasama ang .jpg / .png)
-      Hanapin ang mga linyang may   >>> IMAGE <<<   na comment.
-
-   Folder structure:
-     images/me.jpg
-     images/about.jpg
-     images/projects/project1.jpg ...
-     images/certs/cert1.jpg ...
-   ===================================================================== */
 const CONFIG = {
 
   /* ---------- HOME / HERO ---------- */
@@ -40,30 +26,28 @@ const CONFIG = {
   projects: [
     {
       title: "Skee-Ball Arcade Game",
-      text: "Short description of what this project does.",
+      text: "Skee-Ball arcade game using Arduino, sensors, and a scoring system to detect balls and calculate player scores.",
       image: "skeeball.jpg",   // >>> IMAGE <<< screenshot/picture ng project 1
-      tags: ["PHP", "MySQL"],
+      tags: ["IR Sensors", "Arduino nano","Vb6"],
       link: ""                                  // optional: link ng project (e.g. "https://github.com/...")
     },
     {
       title: "Sumo Bot",
-      text: "Short description of what this project does.",
+      text: "Sumo Bot arecapable of detecting and pushing opponents out of a designated arena using sensors and a microcontroller.",
       image: "sumobot.jpg",   // >>> IMAGE <<< picture ng project 2
-      tags: ["Arduino", "RFID"],
+      tags: ["Arduino", "IR sensor"],
       link: ""
     },
     {
       title: "Power Supply",
-      text: "Short description of what this project does.",
+      text: "power supply circuit capable of converting AC voltage into regulated DC output.",
       image: "powersupply.jpg",   // >>> IMAGE <<< picture ng project 3
-      tags: ["HTML", "CSS", "JS"],
-      link: ""
     },
     {
       title: "Student Assistant Scheduler website",
-      text: "Short description of what this project does.",
+      text: "The Student Assistant Scheduling System is a web-based application that manages the duty schedules of student assistants.",
       image: "SA.jpg",   // >>> IMAGE <<< picture ng project 3
-      tags: ["HTML", "CSS", "JS"],
+      tags: ["HTML", "CSS", "JS","SQL"],
       link: ""
     },
     // Magdagdag ng project: kopyahin ang { ... } at ilagay sa ilalim, lagyan ng kuwit sa pagitan
