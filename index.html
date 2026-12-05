@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header><nav>
+<a class="logo" href="#home" id="logo"></a>
+<button class="menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+<ul class="links" id="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li>
+<li><a href="#projects">Projects</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<a class="btn" href="#contact">Contact Me</a>
+</nav></header>
+
+<section id="home"><div class="split">
+<div class="photo" id="heroPhoto"><img alt="My photo"><div class="ph">Put your photo in<br>images/me.jpg</div></div>
+<div>
+<h1>Hi, I’m <span class="grad" id="hName"></span></h1>
+<p class="role"><span id="typed"></span><span class="caret"></span></p>
+<p class="copy" id="hIntro"></p>
+<div class="row"><a class="btn" href="#projects">View Projects</a><a class="btn ghost" href="#certificates">My Certificates</a></div>
+</div>
+</div></section>
+
+<section id="about"><div class="split">
+<div class="photo" id="aboutPhoto"><img alt="About me photo"><div class="ph">Put your photo in<br>images/me.jpg</div></div>
+<div class="rv">
+<h2>About <span class="grad">Me</span></h2>
+<p class="copy" id="aboutText"></p>
+<a class="btn" href="#contact">Read More</a>
+</div>
+</div></section>
+
+<section id="services">
+<div class="rv"><h2>My <span class="grad">Services</span></h2><p class="sub" id="svcSub"></p></div>
+<div class="grid" id="svcGrid"></div>
+</section>
+
+<section id="projects">
+<div class="rv"><h2>My <span class="grad">Projects</span></h2><p class="sub" id="prjSub"></p></div>
+<div class="grid" id="prjGrid"></div>
+</section>
+
+<section id="certificates">
+<div class="rv"><h2>My <span class="grad">Certificates</span></h2><p class="sub" id="certSub"></p></div>
+<div class="grid" id="certGrid"></div>
+</section>
+
+<section id="contact">
+<div class="rv"><h2>Contact <span class="grad">Me</span></h2><p class="sub" id="cText"></p></div>
+<div class="cgrid" id="cGrid"></div>
+</section>
+
+<footer>© <span id="yr"></span> <span id="fName"></span>. All rights reserved.</footer>
+<dialog id="viewer"><img id="vImg" alt=""></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
